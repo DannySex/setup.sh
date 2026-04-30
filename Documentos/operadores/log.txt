@@ -1,0 +1,5 @@
+Script started on 2026-04-29 19:37:11-06:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="152" LINES="34"]
+]666;vte.shell.postexec=0\]7;file://josuegc-Lenovo-V14-G3-IAP/home/josuegc/Documentos/operadores\]0;josuegc@josuegc-Lenovo-V14-G3-IAP:~/Documentos/operadores\]666;vte.shell.precmd!\[?2004h]0;josuegc@josuegc-Lenovo-V14-G3-IAP: ~/Documentos/operadores[01;32mjosuegc@josuegc-Lenovo-V14-G3-IAP[00m:[01;34m~/Documentos/operadores[00m$ [7mexit[27mexit
+[?2004l]133;C\]666;vte.shell.preexec!\exit
+
+Script done on 2026-04-29 19:37:18-06:00 [COMMAND_EXIT_CODE="0"]
